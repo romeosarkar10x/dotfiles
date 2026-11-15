@@ -67,7 +67,7 @@ return {
             "lua_ls", "jsonls", "ts_ls", "yamlls",
             "lemminx", "pyright", "ruff", "html",
             "cssls", "astro", "prismals", "eslint", "tailwindcss",
-            "postgres_lsp"
+            "postgres_lsp", "graphql"
         })
 
         vim.keymap.set("n", "<leader>lf", function() vim.lsp.buf.format() end)

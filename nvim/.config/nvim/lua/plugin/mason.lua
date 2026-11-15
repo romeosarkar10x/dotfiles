@@ -8,7 +8,8 @@ return {
                 "lua_ls", "jsonls", "ts_ls", "yamlls",
                 "jdtls", "lemminx", "pyright", "ruff",
                 "html", "cssls", "astro", "prismals",
-                "eslint", "tailwindcss", "postgres_lsp"
+                "eslint", "tailwindcss", "postgres_lsp",
+                "graphql"
             },
             automatic_enable = false
         }
