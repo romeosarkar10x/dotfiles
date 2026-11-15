@@ -8,7 +8,7 @@ return {
             "bash", "astro", "c", "dockerfile",
             "git_config", "git_rebase", "gitattributes", "gitignore",
             "html", "java", "javascript", "json", "lua", "python", "scss",
-            "typescript", "tsx", "xml", "yaml"
+            "typescript", "tsx", "xml", "yaml", "graphql"
         })
     end
 }
