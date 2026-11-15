@@ -1,0 +1,11 @@
+{
+    "db": {
+        "disableConnection": true
+    },
+    "format": {
+        "keywordCase": "upper",
+        "lineWidth": 120,
+        "indentSize": 4,
+        "commaStyle": "trailing"
+    }
+}

@@ -58,10 +58,16 @@ return {
             }
         })
 
+        vim.lsp.config("postgres_lsp", {
+            root_markers = { "postgres-language-server.jsonc", ".git" },
+            workspace_required = false,
+        })
+
         vim.lsp.enable({
             "lua_ls", "jsonls", "ts_ls", "yamlls",
             "lemminx", "pyright", "ruff", "html",
-            "cssls", "astro", "prismals", "eslint", "tailwindcss"
+            "cssls", "astro", "prismals", "eslint", "tailwindcss",
+            "postgres_lsp"
         })
 
         vim.keymap.set("n", "<leader>lf", function() vim.lsp.buf.format() end)
