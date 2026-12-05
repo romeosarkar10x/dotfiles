@@ -76,6 +76,29 @@ vim.api.nvim_create_autocmd("FileType", {
     end
 })
 
+local function yank_path(relative)
+    local path = vim.api.nvim_buf_get_name(0)
+
+    if path == "" or vim.bo.buftype ~= "" then
+        vim.notify("No associated file", vim.log.levels.WARN)
+    end
+
+    if relative then
+        path = vim.fn.fnamemodify(path, ":.")
+    end
+
+    vim.fn.setreg("+", path)
+    vim.notify("Yanked: " .. path)
+end
+
+vim.keymap.set("n", "<leader>yp", function ()
+    yank_path(true)
+end, { desc = "Yank relative file path" })
+
+vim.keymap.set("n", "<leader>yP", function ()
+    yank_path(false)
+end, { desc = "Yank absolute file path" })
+
 require("config.lazy")
 require("config.diagnostic")
 
