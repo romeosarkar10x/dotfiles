@@ -99,6 +99,8 @@ vim.keymap.set("n", "<leader>yP", function ()
     yank_path(false)
 end, { desc = "Yank absolute file path" })
 
+vim.keymap.set("n", "<leader>tn", "<cmd>tabnew<CR>", { desc = "New tab" })
+
 require("config.lazy")
 require("config.diagnostic")
 
