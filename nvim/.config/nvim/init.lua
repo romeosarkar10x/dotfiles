@@ -88,6 +88,7 @@ local function yank_path(relative)
     end
 
     vim.fn.setreg("+", path)
+    vim.fn.setreg('"', path)
     vim.notify("Yanked: " .. path)
 end
 
